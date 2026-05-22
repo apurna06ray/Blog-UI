@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Website UI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">My<span style="color:#3872f8;">Blog</span></h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#blogs">Blogs</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Welcome to My Blog Website</h2>
+            <p>Read modern articles about web development, design, and technology.</p>
+            <button>Explore Blogs</button>
+        </div>
+    </section>
+
+    <section class="blogs" id="blogs">
+        <h2 class="section-title">Latest Blogs</h2>
+
+        <div class="blogs-container">
+            <div class="blog-card">
+                <img src="blog.jpeg" alt="Blog Image">
+                <h3>Frontend Development</h3>
+                <p>Learn HTML, CSS, and JavaScript with practical projects.</p>
+                <button>Read More</button>
+            </div>
+
+            <div class="blog-card">
+                <img src="blog2.jpeg" alt="Blog Image">
+                <h3>UI/UX Design</h3>
+                <p>Understand modern UI principles and responsive design concepts.</p>
+                <button>Read More</button>
+            </div>
+
+            <div class="blog-card">
+                <img src="blog3.jpeg" alt="Blog Image">
+                <h3>Technology Trends</h3>
+                <p>Explore the latest Technology trends and innovations.</p>
+                <button>Read More</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>About Us</h2>
+            <p>
+                This blog website is designed using HTML and Css.
+                It demonstrates responsive layouts, Flexbox, Grid, cards, forms, and clean UI design.
+            </p>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Enter your name" required>
+
+            <input type="email" placeholder="Enter your email" required>
+
+            <textarea rows="5" placeholder="Enter your message"></textarea>
+
+            <button type="submit">Send message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy 2026 MyBlogs. All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>
